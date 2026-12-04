@@ -1,0 +1,6 @@
+{
+  "kind": "review", "id": "review-led-v1", "project": "demo", "owner": "verification-engineer",
+  "revision": 1, "artifact_id": "handoff-led-v1", "finding": "Specify a current-limiting resistor and MCU pin current limit before design use",
+  "severity": "high", "status": "open", "requested_owner": "electrical-engineer", "revision_count": 0,
+  "evidence": [{"check": "fixture handoff inspection", "status": "fail", "detail": "Missing resistor and current budget"}]
+}

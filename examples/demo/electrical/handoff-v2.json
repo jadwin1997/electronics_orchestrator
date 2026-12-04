@@ -1,0 +1,9 @@
+{
+  "kind": "handoff", "id": "handoff-led-v2", "project": "demo", "owner": "electrical-engineer",
+  "revision": 2, "interface_id": "interface-led-v1", "finding_id": "review-led-v1",
+  "child_session_id": "ses_example_not_a_real_session",
+  "inputs": ["verification/review-v1.json"], "outputs": ["electrical/design.json"], "units": ["V", "mA"],
+  "assumptions": ["MCU pin limit remains unknown"],
+  "evidence": [{"check": "physical test", "status": "not-run", "detail": "No hardware exists"}],
+  "risks": ["Revision request remains blocked pending MCU pin limit; escalate if repeated"]
+}

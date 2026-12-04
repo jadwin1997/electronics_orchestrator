@@ -1,0 +1,4 @@
+{
+  "kind": "approval", "id": "approval-demo-1", "project": "demo", "owner": "human",
+  "revision": 1, "action": "fabrication", "status": "pending", "scope": "Example fixture only; no fabrication authorized"
+}

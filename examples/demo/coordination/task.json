@@ -1,0 +1,7 @@
+{
+  "kind": "task", "id": "task-led-example", "project": "demo", "owner": "engineering-orchestrator",
+  "revision": 1, "description": "Fixture: specify an LED interface only; not a buildable design",
+  "assignee": "electrical-engineer", "dependencies": ["interface-led-v1"],
+  "acceptance": ["Owner documents a pin and voltage assumption", "Verification reviews the handoff"],
+  "child_session_id": "ses_example_not_a_real_session"
+}

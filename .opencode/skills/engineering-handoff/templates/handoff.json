@@ -1,0 +1,7 @@
+{
+  "kind": "handoff", "id": "handoff-example-1", "project": "example", "owner": "electrical-engineer",
+  "revision": 1, "interface_id": "interface-example-1", "inputs": ["coordination/task.json"],
+  "outputs": ["electrical/design.md"], "units": ["mm", "V"], "assumptions": ["Confirm before use"],
+  "evidence": [{"check": "schematic ERC", "status": "not-run", "detail": "Tool not available"}],
+  "risks": ["Unverified design"]
+}

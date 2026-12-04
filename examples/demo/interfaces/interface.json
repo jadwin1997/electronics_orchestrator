@@ -1,0 +1,5 @@
+{
+  "kind": "interface", "id": "interface-led-v1", "project": "demo", "owner": "engineering-orchestrator",
+  "revision": 1, "status": "proposed", "acknowledged_by": [],
+  "contracts": [{"name": "logic-high", "value": 3.3, "unit": "V", "source_owner": "electrical-engineer", "consumer_owner": "firmware-engineer"}]
+}

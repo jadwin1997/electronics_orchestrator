@@ -1,0 +1,6 @@
+{
+  "kind": "review", "id": "review-example-1", "project": "example", "owner": "verification-engineer",
+  "revision": 1, "artifact_id": "handoff-example-1", "finding": "Replace with a concrete finding",
+  "severity": "medium", "status": "open", "requested_owner": "electrical-engineer",
+  "revision_count": 0, "evidence": [{"check": "contract consistency", "status": "not-run", "detail": "Awaiting artifacts"}]
+}

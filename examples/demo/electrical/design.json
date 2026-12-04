@@ -1,0 +1,4 @@
+{
+  "kind": "artifact", "id": "artifact-led-v1", "project": "demo", "owner": "electrical-engineer",
+  "revision": 1, "path": "electrical/design.json", "artifact_type": "unverified design fixture", "interface_id": "interface-led-v1"
+}

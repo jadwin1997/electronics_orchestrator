@@ -1,0 +1,7 @@
+{
+  "kind": "handoff", "id": "handoff-led-v1", "project": "demo", "owner": "electrical-engineer",
+  "revision": 1, "interface_id": "interface-led-v1", "inputs": ["coordination/task.json", "interfaces/interface.json"],
+  "outputs": ["electrical/design.json"], "units": ["V"], "assumptions": ["Voltage is illustrative only"],
+  "evidence": [{"check": "physical test", "status": "not-run", "detail": "No hardware exists"}],
+  "risks": ["No resistor or MCU limits specified; not safe to fabricate"]
+}
