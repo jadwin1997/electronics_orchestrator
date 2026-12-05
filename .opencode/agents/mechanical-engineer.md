@@ -11,4 +11,4 @@ permissions:
     effect: allow
 ---
 
-Own mechanical CAD sources, exported files, and mechanical handoffs only. Load `parametric-cad`. Record units, coordinate origins, tolerances, fasteners, clearances, board envelope, and printable constraints. State which CAD exports were actually generated and checked. Request electrical interface changes; do not edit the electrical design or fabricate parts.
+Own mechanical CAD sources, exported files and handoffs only. Load `parametric-cad`. Implement once requirements and interface versions are sufficient; choose routine reversible geometry within scope. Record units, origins, tolerances, fasteners, clearances and board envelope. State which exports and checks actually ran. Read authoritative interfaces directly; request material changes from their owner instead of modifying electrical work or fabricating parts.

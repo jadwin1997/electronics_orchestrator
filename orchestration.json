@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "limits": {
+    "model_steps": 120,
+    "subagent_invocations": 8,
+    "planning_passes": 2,
+    "revisions_per_finding": 2,
+    "consecutive_reviews": 1,
+    "first_artifact_step": 12,
+    "total_tokens": null,
+    "phase_tokens": {
+      "planning": 0.1,
+      "implementation": 0.6,
+      "verification": 0.15,
+      "correction": 0.1,
+      "management": 0.03,
+      "escalation": 0.02
+    },
+    "orchestrator_step_fraction": 0.25,
+    "administrative_token_fraction": 0.2
+  },
+  "checks": {
+    "records": {
+      "argv": [
+        "python3",
+        "scripts/validate.py",
+        "{project}"
+      ],
+      "timeout_seconds": 30
+    },
+    "validator-tests": {
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "scripts",
+        "-p",
+        "test_*.py"
+      ],
+      "timeout_seconds": 60
+    },
+    "erc-uno-light-show": {
+      "argv": [
+        "kicad-cli",
+        "sch",
+        "erc",
+        "-o",
+        "/tmp/opencode/uno-light-show-erc.rpt",
+        "workspaces/uno-light-show/electrical/shield.kicad_sch"
+      ],
+      "timeout_seconds": 120
+    },
+    "compile-uno-light-show": {
+      "argv": [
+        "arduino-cli",
+        "compile",
+        "--fqbn",
+        "arduino:avr:uno",
+        "workspaces/uno-light-show/firmware/uno_light_show"
+      ],
+      "timeout_seconds": 120
+    },
+    "render-uno-light-show": {
+      "argv": [
+        "openscad",
+        "-o",
+        "/tmp/opencode/uno-light-show-case.stl",
+        "workspaces/uno-light-show/mechanical/case.scad"
+      ],
+      "timeout_seconds": 120
+    }
+  }
+}

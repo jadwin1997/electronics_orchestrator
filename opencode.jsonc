@@ -5,6 +5,14 @@
   "permissions": [
     { "action": "external_directory", "resource": "*", "effect": "ask" },
     { "action": "shell", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "git status *", "effect": "allow" },
+    { "action": "shell", "resource": "git diff --stat", "effect": "allow" },
+    { "action": "shell", "resource": "git diff --check", "effect": "allow" },
+    { "action": "shell", "resource": "python3 scripts/validate.py *", "effect": "allow" },
+    { "action": "shell", "resource": "kicad-cli version", "effect": "allow" },
+    { "action": "shell", "resource": "arduino-cli version", "effect": "allow" },
+    { "action": "shell", "resource": "arduino-cli core list", "effect": "allow" },
+    { "action": "shell", "resource": "arduino-cli board listall *", "effect": "allow" },
     { "action": "subagent", "resource": "*", "effect": "deny" }
   ]
 }
