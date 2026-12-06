@@ -1,4 +1,4 @@
-# Modular engineering agents for OpenCode V2
+# Electronics Agent Orchestrator for OpenCode V2
 
 Project-local setup for OpenCode **v2.2.0**. Nothing here changes user/global configuration or installs CAD toolchains. Official references: [config](https://opencode.ai/v2/docs/config), [agents](https://opencode.ai/v2/docs/agents), [skills](https://opencode.ai/v2/docs/skills), [permissions](https://opencode.ai/v2/docs/permissions), [tools/subagents](https://opencode.ai/v2/docs/tools#subagent).
 
