@@ -1,7 +1,7 @@
 ---
 description: Independently reviews artifacts and records reproducible engineering findings
 mode: subagent
-model: openai/gpt-6-astra
+model: openai/gpt-6-sol
 permissions:
   - action: edit
     resource: "*"

@@ -1,7 +1,7 @@
 ---
 description: Produces parametric enclosure CAD and mechanical integration deliverables
 mode: subagent
-model: openai/gpt-6-luna
+model: openai/gpt-6-sol
 permissions:
   - action: edit
     resource: "*"

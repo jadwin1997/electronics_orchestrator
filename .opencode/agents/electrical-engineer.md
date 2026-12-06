@@ -1,7 +1,7 @@
 ---
 description: Designs circuits, selects parts and creates schematic and PCB engineering artifacts
 mode: subagent
-model: openai/gpt-6-luna
+model: openai/gpt-6-sol
 permissions:
   - action: edit
     resource: "*"
